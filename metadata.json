@@ -1,0 +1,6 @@
+{
+  "name": "IdeaFlow Studio",
+  "description": "Infinite Canvas Dashboard for designing ideas and transforming visual mind maps into structured scientific Notebook documents with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
